@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<mod description="The Entirety of the Tribal Stage Gift theme, also known as &quot;Hoola Hoola&quot; by Peter Sander" displayName="Foola Hoola" dllsBuild="$SPOREMOD_DLLS_BUILD" githubUrl="https://github.com/Pengu-94/Foola-Hoola.git" hasCustomInstaller="false" installerSystemVersion="1.0.1.2" isExperimental="$SPOREMOD_EXPERIMENTAL" unique="FoolaHoola" websiteUrl="https://github.com/Pengu-94/Foola-Hoola.git">
+  <prerequisite game="GalacticAdventures">FoolaHoola.package</prerequisite>
+</mod>
